@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Original dataset folders
+Crazing/
+Inclusion/
+Patches/
+Pitted_surface/
+Rolled-in_scale/
+Scratches/
+neu_dataset/
+
+# Duplicate model checkpoint
+best_model.keras
